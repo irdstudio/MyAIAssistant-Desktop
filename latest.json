@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.22.12",
-  "zip_url_github": "https://github.com/irdstudio/myaiworkbench-desktop/releases/download/v2026.12.22.12/MyAIWorkbench-desktop-v2026.12.22.12-win-x64.zip",
-  "zip_url_gitee": "https://gitee.com/irdstudio_admin/myaiworkbench-desktop/releases/download/v2026.12.22.12/MyAIWorkbench-desktop-v2026.12.22.12-win-x64.zip",
-  "sha256": "df5ddc7c97763b165ecf4257cd12f260a87f62b2717ce683f5cd5fa0bba07086",
-  "size": 55715820,
-  "released_at": "2026-12-23T14:12:28",
-  "notes": "我的AI工作台桌面版 v2026.12.22.12 便携发布（self-contained win-x64）"
+  "version": "v2026.12.27.1",
+  "zip_url_github": "https://github.com/irdstudio/MyAIAssistant-Desktop/releases/download/v2026.12.27.1/MyAIAssistant-desktop-v2026.12.27.1-win-x64.zip",
+  "zip_url_gitee": "https://gitee.com/irdstudio_admin/MyAIAssistant-Desktop/releases/download/v2026.12.27.1/MyAIAssistant-desktop-v2026.12.27.1-win-x64.zip",
+  "sha256": "a9feeb8205ef3117cea4016fca7071faecd08887dc8d33841efed68a3cb7099d",
+  "size": 55792322,
+  "released_at": "2026-12-27T12:26:20",
+  "notes": "我的AI管家桌面版 v2026.12.27.1 便携发布（self-contained win-x64）"
 }
