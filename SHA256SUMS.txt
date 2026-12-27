@@ -1,1 +1,1 @@
-df5ddc7c97763b165ecf4257cd12f260a87f62b2717ce683f5cd5fa0bba07086  MyAIWorkbench-desktop-v2026.12.22.12-win-x64.zip  55715820 bytes  2026-12-23 14:12
+a9feeb8205ef3117cea4016fca7071faecd08887dc8d33841efed68a3cb7099d  MyAIAssistant-desktop-v2026.12.27.1-win-x64.zip  55792322 bytes  2026-12-27 12:26
