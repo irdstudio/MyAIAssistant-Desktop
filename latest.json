@@ -1,9 +1,9 @@
 {
-  "version": "v2027.01.02.1",
-  "zip_url_github": "https://github.com/irdstudio/MyAIAssistant-Desktop/releases/download/v2027.01.02.1/MyAIAssistant-desktop-v2027.01.02.1-win-x64.zip",
-  "zip_url_gitee": "https://gitee.com/irdstudio_admin/MyAIAssistant-Desktop/releases/download/v2027.01.02.1/MyAIAssistant-desktop-v2027.01.02.1-win-x64.zip",
-  "sha256": "dc9431e6b3f512e3c38cc4180e7207daecfb9c6271827cffa7939dbdddae2272",
-  "size": 56933611,
-  "released_at": "2027-01-02T19:15:20",
-  "notes": "我的AI管家桌面版 v2027.01.02.1 便携发布（self-contained win-x64）"
+  "version": "v2027.01.03.1",
+  "zip_url_github": "https://github.com/irdstudio/MyAIAssistant-Desktop/releases/download/v2027.01.03.1/MyAIAssistant-desktop-v2027.01.03.1-win-x64.zip",
+  "zip_url_gitee": "https://gitee.com/irdstudio_admin/MyAIAssistant-Desktop/releases/download/v2027.01.03.1/MyAIAssistant-desktop-v2027.01.03.1-win-x64.zip",
+  "sha256": "8ebd047d2086f9f9e0e6fe4a97c2d1da5f500b81d4d8740692de78f62eee291f",
+  "size": 56931074,
+  "released_at": "2027-01-02T21:56:53",
+  "notes": "我的AI管家桌面版 v2027.01.03.1 便携发布（self-contained win-x64）"
 }
