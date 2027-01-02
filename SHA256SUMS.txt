@@ -1,1 +1,1 @@
-113c076592134e1edb1dad6b598f19bf1b405fe052f4e51d79b4f76a5ea6a8a5  MyAIAssistant-desktop-v2026.12.29.1-win-x64.zip  56901819 bytes  2026-12-29 11:21
+dc9431e6b3f512e3c38cc4180e7207daecfb9c6271827cffa7939dbdddae2272  MyAIAssistant-desktop-v2027.01.02.1-win-x64.zip  56933611 bytes  2027-01-02 19:15
